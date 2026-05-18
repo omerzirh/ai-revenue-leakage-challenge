@@ -1,0 +1,20 @@
+# secrets
+**/.env
+**/.env.local
+
+# python
+**/.venv/
+**/__pycache__/
+**/*.pyc
+
+# langgraph checkpoints (local dev state)
+**/checkpoints.sqlite
+**/checkpoints.sqlite-*
+
+# node
+**/node_modules/
+**/dist/
+
+# misc
+.DS_Store
+**/.DS_Store

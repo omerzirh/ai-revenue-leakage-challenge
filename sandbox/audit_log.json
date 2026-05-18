@@ -1,0 +1,14 @@
+[
+  {
+    "at": "2026-05-18T09:09:42.496189Z",
+    "event": "apply",
+    "action_id": "ACT-4CEE28DC",
+    "action_type": "credit_memo"
+  },
+  {
+    "at": "2026-05-18T09:14:15.260531Z",
+    "event": "apply",
+    "action_id": "ACT-575945BC",
+    "action_type": "make_good_invoice"
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "action_id": "ACT-575945BC",
+  "action_type": "make_good_invoice",
+  "status": "applied",
+  "created_at": "2026-05-18T09:13:53.245140Z",
+  "payload": {
+    "invoice_id": "INV-MG-EED7E30D",
+    "plan_id": "C-1010",
+    "customer_name": "Initech",
+    "amount_invoiced": 15000.0,
+    "currency": "USD",
+    "reason": "Underbilled annual base plan 2025 (net of $5000 goodwill discount)",
+    "issue_date": "2026-05-18"
+  },
+  "applied_at": "2026-05-18T09:14:15.259833Z"
+}
